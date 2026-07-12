@@ -1,0 +1,38 @@
+# Environment
+.env
+
+# WordPress core (устанавливается через composer)
+src/web/wp/
+src/web/app/plugins/
+src/web/app/mu-plugins/
+src/web/app/upgrade/
+
+# Composer
+src/vendor/
+
+# Медиафайлы
+src/web/app/uploads/
+
+# Дампы БД
+*.sql
+*.sql.gz
+
+# Логи
+*.log
+
+# Системные файлы
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Node modules (для Sage темы)
+node_modules/
+dist/
+
+# Docker volumes
+mysql_data/
+
+# SSL сертификаты (для разработки)
+docker/nginx/certs/*.pem
+docker/nginx/certs/*.key
